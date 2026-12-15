@@ -1,5 +1,49 @@
-# 💫 About Me:
-# 👋 Hi, I'm Adil Khan<br><br>### Senior Staff Software Engineer | AI Engineer | Backend & Distributed Systems Architect<br><br>I'm a software engineer with **15 years of experience** building scalable backend systems, distributed architectures, and enterprise applications.<br><br>My core expertise is in **Java, Spring Boot, Microservices, Kafka, and Cloud-native technologies**. I'm increasingly focused on AI engineering, building practical applications using **Generative AI, RAG, Agentic AI, LLMs, and AI-powered automation**.<br><br>I enjoy combining strong software engineering principles with emerging AI technologies to solve real-world problems.<br><br>My philosophy: **Learn → Implement → Repeat.** 🚀<br><br>---<br><br>## 💡 About Me<br><br>- 🔭 Currently exploring and building AI-powered applications, RAG pipelines, and multi-agent systems.<br>- 👯 Looking to collaborate on GenAI, Agentic AI, RAG, and enterprise AI projects.<br>- 🤝 Happy to help with Java backend architecture, distributed systems, microservices, Kafka, and AI system design.<br>- 🌱 Currently learning advanced AI engineering, LangGraph, LLM evaluation, and agent orchestration.<br>- 💬 Ask me about Java, Spring Boot, Microservices, Kafka, System Design, RAG, and Agentic AI.<br>- ⚡ Fun fact: I believe the best way to learn a technology is to build something real with it.<br><br>## 🛠️ Technologies & Tools<br><br>**Backend:** Java, Scala, Python, Spring Boot, REST APIs, GraphQL<br><br>**Distributed Systems:** Microservices, Apache Kafka, RabbitMQ, Event-Driven Architecture<br><br>**AI Engineering:** Generative AI, RAG, LangChain, LangGraph, LLMs, Vector Databases, AI Agents<br><br>**Cloud & DevOps:** Azure, OCI, Docker, Kubernetes, Jenkins, GitHub Actions<br><br>**Databases:** MySQL, MongoDB, PL/SQL<br><br>**Security:** OAuth 2.0, OpenID Connect, JWT, RBAC, Keycloak<br><br>---<br><br>## 🚀 Featured Projects<br><br>- **[MediBot](https://github.com/adilmkhan1/medibot)** – Advanced RAG application.<br>- **[Traveller Agent](https://github.com/adilmkhan1/traveller-agent)** – Multi-agent travel coordinator built using LangGraph.<br>- **[AI Course Hands-on](https://github.com/adilmkhan1/AI_Course_HandsOn)** – Hands-on learning and implementation of RAG, LLMs, and Agentic AI.<br><br>---<br><br>*Always curious. Always building. Always learning.* 🚀
+# 💫 About Me
+
+Hi, I'm **Adil Khan** — **Senior Staff Software Engineer | AI Engineer | Backend & Distributed Systems Architect**.
+
+I have **15 years of experience** building scalable backend systems, distributed architectures, and enterprise applications.
+
+My core expertise is in **Java, Spring Boot, microservices, Kafka, and cloud-native technologies**. I'm increasingly focused on AI engineering, building practical applications using **Generative AI, RAG, Agentic AI, LLMs, and AI-powered automation**.
+
+I enjoy combining strong software engineering principles with emerging AI technologies to solve real-world problems.
+
+**My philosophy:** Learn → Implement → Repeat. 🚀
+
+## 💡 What I'm Up To
+
+- 🔭 Currently exploring and building AI-powered applications, RAG pipelines, and multi-agent systems.
+- 👯 Looking to collaborate on GenAI, Agentic AI, RAG, and enterprise AI projects.
+- 🤝 Happy to help with Java backend architecture, distributed systems, microservices, Kafka, and AI system design.
+- 🌱 Currently learning advanced AI engineering, LangGraph, LLM evaluation, and agent orchestration.
+- 💬 Ask me about Java, Spring Boot, microservices, Kafka, system design, RAG, and Agentic AI.
+- ⚡ Fun fact: I believe the best way to learn a technology is to build something real with it.
+
+## 🛠️ Technologies & Tools
+
+**Backend:** Java, Scala, Python, Spring Boot, REST APIs, GraphQL
+
+**Distributed Systems:** Microservices, Apache Kafka, RabbitMQ, Event-Driven Architecture
+
+**AI Engineering:** Generative AI, RAG, LangChain, LangGraph, LLMs, Vector Databases, AI Agents
+
+**Cloud & DevOps:** Azure, OCI, Docker, Kubernetes, Jenkins, GitHub Actions
+
+**Databases:** MySQL, MongoDB, PL/SQL
+
+**Security:** OAuth 2.0, OpenID Connect, JWT, RBAC, Keycloak
+
+---
+
+## 🚀 Featured Projects
+
+- **[MediBot](https://github.com/adilmkhan1/medibot)** – Advanced RAG application.
+- **[Traveller Agent](https://github.com/adilmkhan1/traveller-agent)** – Multi-agent travel coordinator built using LangGraph.
+- **[AI Course Hands-on](https://github.com/adilmkhan1/AI_Course_HandsOn)** – Hands-on learning and implementation of RAG, LLMs, and Agentic AI.
+
+---
+
+*Always curious. Always building. Always learning.* 🚀
 
 
 ## 🌐 Socials:
